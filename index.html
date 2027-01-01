@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        name="description"
+        content="Maximize Your World — 전자책과 온라인 강의"
+    >
+
+    <title>Maximize Your World | Digital Library</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <a class="brand" href="index.html">
+            MAXIMIZE YOUR WORLD<span>.</span>
+        </a>
+
+        <span>DIGITAL LIBRARY / MAX KIM</span>
+    </header>
+
+    <main>
+        <!-- Intro -->
+        <section class="intro">
+            <p class="eyebrow">INDEPENDENT LEARNING / 001</p>
+
+            <h1>
+                Knowledge<br>
+                without limits<span>.</span>
+            </h1>
+
+            <p>Technology. Knowledge. Personal Growth.</p>
+        </section>
+
+        <!-- Content Filters -->
+        <nav aria-label="콘텐츠 분류" id="filters">
+            <button data-filter="all" aria-pressed="true">
+                All
+            </button>
+
+            <button data-filter="book" aria-pressed="false">
+                Books
+            </button>
+
+            <button data-filter="course" aria-pressed="false">
+                Courses
+            </button>
+
+            <button data-filter="free" aria-pressed="false">
+                Free
+            </button>
+        </nav>
+
+        <!-- Technology & Career -->
+        <section class="collection" data-group="tech">
+            <div class="collection-head">
+                <h2>01 — Technology & Career</h2>
+
+                <div class="controls">
+                    <button
+                        data-dir="-1"
+                        aria-label="01 — Technology & Career 이전"
+                    >
+                        ←
+                    </button>
+
+                    <button
+                        data-dir="1"
+                        aria-label="01 — Technology & Career 다음"
+                    >
+                        →
+                    </button>
+                </div>
+            </div>
+
+            <div id="shelf"
+                class="shelf"
+                tabindex="0"
+                aria-label="01 — Technology & Career 갤러리"
+            ></div>
+
+            <p class="empty" hidden>
+                등록된 콘텐츠가 없습니다.
+            </p>
+        </section>
+
+        <!-- Personal Growth & Lifestyle -->
+        <section class="collection" data-group="growth">
+            <div class="collection-head">
+                <h2>02 — Personal Growth & Lifestyle</h2>
+
+                <div class="controls">
+                    <button
+                        data-dir="-1"
+                        aria-label="02 — Personal Growth & Lifestyle 이전"
+                    >
+                        ←
+                    </button>
+
+                    <button
+                        data-dir="1"
+                        aria-label="02 — Personal Growth & Lifestyle 다음"
+                    >
+                        →
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="shelf"
+                tabindex="0"
+                aria-label="02 — Personal Growth & Lifestyle 갤러리"
+            ></div>
+
+            <p class="empty" hidden>
+                등록된 콘텐츠가 없습니다.
+            </p>
+        </section>
+
+        <!-- Status Message -->
+        <p id="status" role="status"></p>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © Maximize Your World · Max Kim
+    </footer>
+
+    <!-- Book Detail Dialog -->
+    <dialog id="book-dialog" aria-labelledby="dialog-title">
+        <button id="close-dialog" aria-label="닫기">
+            ×
+        </button>
+
+        <div id="dialog-content"></div>
+    </dialog>
+</body>
+</html>

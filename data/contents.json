@@ -1,0 +1,156 @@
+[
+  {
+    "id": "jsp",
+    "title": "JSP 기반 웹 시스템 이해와 전산직 실무 입문 (이론)",
+    "author": "Max Kim",
+    "image": "",
+    "description": "Servlet · JDBC · MVC",
+    "links": [
+      {
+        "name": "클래스101",
+        "type": "course",
+        "url": ""
+      },
+      {
+        "name": "부크크",
+        "type": "book",
+        "url": "https://bookk.co.kr/author/books/6aa9f8cbe8fa532cab700c37"
+      },
+      {
+        "name": "YES24",
+        "type": "book",
+        "url": "https://www.yes24.com/product/goods/1967214767"
+      }
+    ],
+    "group": "tech",
+    "coverColor": "#344e40",
+    "textColor": "#f5efe2",
+    "coverStyle": "classic",
+    "subtitle": "Servlet · JDBC · MVC 실무 입문.",
+    "categories": [
+      "book",
+      "course"
+    ]
+  },
+  {
+    "id": "interview",
+    "title": "60분 만에 끝내는 전산직 면접 100선",
+    "author": "Max Kim",
+    "image": "",
+    "description": "전산직 취업 준비를 위한 기본 및 심화 면접 질문.",
+    "links": [
+      {
+        "name": "유튜브",
+        "type": "course",
+        "url": "https://youtu.be/mPW4gJgrjv4?si=fCF8NwbK96sBWEw0"
+      },
+      {
+        "name": "부크크",
+        "type": "book",
+        "url": ""
+      }
+    ],
+    "group": "tech",
+    "coverColor": "#24495d",
+    "textColor": "#f5efe2",
+    "coverStyle": "classic",
+    "subtitle": "전산직 취업 준비를 위한 기본 면접 질문.",
+    "categories": [
+      "book",
+      "course"
+    ]
+  },
+  {
+    "id": "interview-qna",
+    "title": "이런 것도 알아? : 선임이 툭 던지는 전산직 실무 질문답서",
+    "author": "Max Kim",
+    "image": "",
+    "description": "전산직 취업 준비를 위한 심화 면접 질문.",
+    "links": [
+      {
+        "name": "유튜브",
+        "type": "course",
+        "url": "https://youtu.be/JNXyWmTz-Bs?si=b9JXVrmL91zyFTV0"
+      },
+      {
+        "name": "부크크",
+        "type": "book",
+        "url": ""
+      }
+    ],
+    "group": "tech",
+    "coverColor": "#24495d",
+    "textColor": "#f5efe2",
+    "coverStyle": "classic",
+    "subtitle": "전산직 취업 준비를 위한 기본 및 심화 면접 질문.",
+    "categories": [
+      "book",
+      "course"
+    ]
+  },
+  {
+    "id": "planner",
+    "title": "2027 Digital Planner",
+    "author": "Max Kim",
+    "image": "",
+    "description": "2027 디지털 플래너 소개.",
+    "links": [
+      {
+          "name": "직장인플래너",
+          "type": "download",
+            "url": "pdf/2027_staff.pdf",
+          "download": true,
+           "filename": "2027_staff.pdf"
+      },
+      {
+          "name": "취업준비플래너",
+          "type": "download",
+            "url": "pdf/2027_carrier.pdf",
+          "download": true,
+           "filename": "2027_carrier.pdf"
+      },
+      {
+          "name": "수능준비플래너",
+          "type": "download",
+          "url": "pdf/2027_suneung.pdf",
+          "download": true,
+          "filename": "2027_suneung.pdf"
+      }
+    ],
+    "group": "growth",
+    "coverColor": "#ded6c6",
+    "textColor": "#262626",
+    "coverStyle": "minimal",
+    "subtitle": "디지털 플래너 소개.",
+    "categories": [
+      "free"
+    ]
+  },
+  {
+    "id": "potential",
+    "group": "growth",
+    "title": "나만의 블로그로 가치를 높여라",
+    "author": "Max Kim",
+    "image": "",
+    "description": "콘텐츠 소개 예시입니다.",
+    "links": [
+      {
+        "name": "부크크",
+        "type": "book",
+        "url": "https://bookk.co.kr/author/books/6af46b0ed0a65c4f1a0b0311"
+      },
+      {
+        "name": "YES24",
+        "type": "book",
+        "url": "https://www.yes24.com/product/goods/201270707"
+      }
+    ],
+    "coverColor": "#936344",
+    "textColor": "#f5efe2",
+    "coverStyle": "modern",
+    "subtitle": "콘텐츠 소개 예시입니다.",
+    "categories": [
+      "book"
+    ]
+  }
+]
